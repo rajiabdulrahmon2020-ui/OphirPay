@@ -39,6 +39,8 @@ import json
 import sys
 from datetime import datetime, timezone
 
+import utils.transport
+import utils.session
 DEFAULT_MAX_AGE_SECONDS = 300  # replay-protection window
 
 
